@@ -4,8 +4,10 @@ Learning objectives:
 - Use shared memory tiles with halo region for stencil operations.
 - Practice __syncthreads and boundary conditions.
 
+Difficulty: Medium
+
 Build:
-- nvcc -O2 image_blur_shared.cu -o blur_shared
+- make
 
 Run:
 - ./blur_shared &lt;width&gt; &lt;height&gt;

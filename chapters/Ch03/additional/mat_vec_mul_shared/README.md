@@ -4,8 +4,10 @@ Learning objectives:
 - Tile the vector into shared memory to reduce global memory traffic.
 - Practice grid/block configuration and boundary checks.
 
+Difficulty: Medium
+
 Build:
-- nvcc -O2 mat_vec_mul_shared.cu -o mvm_shared
+- make
 
 Run:
 - ./mvm_shared &lt;n&gt;

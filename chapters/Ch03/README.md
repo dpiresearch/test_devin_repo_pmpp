@@ -22,3 +22,10 @@ Additional labs overview:
 - device_query: Query and print device properties (relates to resource limits/occupancy)
 
 See additional/ folder for details.
+Build
+- Build all additional labs:
+  - make -C ../../..
+- Or build per lab by running make within each additional lab folder.
+
+Additional exercises
+- See additional/exercises/ for written exercises that complement the labs with analysis and coding prompts.

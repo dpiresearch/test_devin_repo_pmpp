@@ -22,3 +22,9 @@ Repository layout:
     - additional/   Added variations for practice and deeper learning
 
 License: MIT (see LICENSE)
+Build
+- Use make at the repo root to build all Chapter 3 additional labs:
+  - make
+  - make clean
+
+To build a single lab, cd into its folder under chapters/Ch03/additional/... and run make.
